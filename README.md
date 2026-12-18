@@ -2,9 +2,9 @@
   <h1>AI Educational Content Studio (Ver 2.0)</h1>
   <p><strong>The Scientific Assistant for Official Ollama Cloud Models • Showcase &amp; Documentation Hub</strong></p>
   <p>
-    <a href="https://payhip.com/ApplicationsProjectsAIwithLargeLanguageModelsLLMs"><img src="https://img.shields.io/badge/Official_Store-Payhip-4F46E5?style=for-the-badge" alt="Payhip Store" /></a>
     <a href="./docs/AI_Educational_Content_Studio_En_Ver_2_0.pdf"><img src="https://img.shields.io/badge/Overview_Presentation-PDF-0284C7?style=for-the-badge" alt="Overview PDF" /></a>
     <a href="./docs/User_Manual_AI_Educational_Content_Studio_En_Ver_2_0.pdf"><img src="https://img.shields.io/badge/User_Manual-PDF-0F766E?style=for-the-badge" alt="User Manual PDF" /></a>
+    <a href="https://artificial-intelligence-uop.pages.dev/"><img src="https://img.shields.io/badge/Open_Portal_AI-Live_Ecosystem-1D4ED8?style=for-the-badge" alt="Open Portal AI" /></a>
   </p>
   <img src="./assets/edu-content-studio-cover.jpg" alt="AI Educational Content Studio Ver 2.0" width="100%" />
 </div>
@@ -23,7 +23,7 @@
 * **[Complete User Manual (User_Manual_AI_Educational_Content_Studio_En_Ver_2_0.pdf)](./docs/User_Manual_AI_Educational_Content_Studio_En_Ver_2_0.pdf)**
 
 ## Official Links
-* **Payhip Store:** https://payhip.com/ApplicationsProjectsAIwithLargeLanguageModelsLLMs
 * **Open Portal: Artificial Intelligence (Free Open Ecosystem):** https://artificial-intelligence-uop.pages.dev/
 * **ORCID:** https://orcid.org/0009-0001-9983-0156
 * **IEEE Collabratec:** https://ieee-collabratec.ieee.org/app/p/EvangelosPefanis
+* **GitHub Profile:** https://github.com/pefanis27
